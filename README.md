@@ -71,7 +71,6 @@ Essa realidade foi percebida pelo grupo a partir da própria experiência no amb
 
 ### ✧ Prompt utilizado
 
-text
 Pedimos um protótipo de alta fidelidade de um guia digital (não uma
 plataforma de cursos) para quem quer aprender Libras, com identidade
 amarela, cinco seções na Home e quatro telas obrigatórias: login,
