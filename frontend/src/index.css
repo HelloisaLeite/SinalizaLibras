@@ -1,0 +1,38 @@
+:root {
+  --background-color: #fdfaf1;
+
+  /* textos */
+  --primary-text-color: #161616;
+  --primary-text-font-size: 16px;
+  --secondary-text-color: #4A4949;
+  --text-placeholder-color: #4A4949;
+  --text-font-weight: 300;
+  --text-font-family: 'Poppins', sans-serif;
+  --title-font-family: 'Poppins', sans-serif;
+  --secondary-title-color: #e2833c;
+  --primary-title-color: #161616;
+
+  /* botoes */
+  --primary-button-color: #2c1e13;
+  --primary-button-text-color: #eec55e;
+
+  /* links/navegacao */
+  --hover-color: #faeec9;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-color);
+  font-family: var(--text-font-family);
+  color: var(--primary-text-color);
+  font-size: var(--primary-text-font-size);
+}
