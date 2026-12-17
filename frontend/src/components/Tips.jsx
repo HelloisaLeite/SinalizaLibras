@@ -13,28 +13,28 @@ const tips = [
         slug: "conversa",
         title: "Converse com pessoas surdas",
         text: "É no contato real que a língua ganha vida. Procure associações, eventos e grupos da sua cidade.",
-        icon: "/src/assets/icon-community.svg",
+        icon: "/src/assets/icon-community.png",
     },
     {
         id: 3,
         slug: "expressao",
         title: "Use o rosto e o corpo",
         text: "Expressões faciais e corporais fazem parte da gramática da Libras: mudam o sentido e a intensidade do que é dito.",
-        icon: "/src/assets/icon-smile.svg",
+        icon: "/src/assets/icon-smile.png",
     },
     {
         id: 4,
         slug: "cultura",
         title: "Respeite a cultura surda",
         text: "Aprenda com humildade, valorize quem ensina e conheça a história e as conquistas da comunidade surda.",
-        icon: "/src/assets/icon-heart.svg",
+        icon: "/src/assets/icon-heart.png",
     },
     {
         id: 5,
         slug: "materiais",
         title: "Combine diferentes materiais",
         text: "Misture curso, dicionário, aplicativo e vídeos. Cada formato reforça o aprendizado de um jeito.",
-        icon: "/src/assets/icon-layers.svg",
+        icon: "/src/assets/icon-layers.png",
     },
 ];
 
