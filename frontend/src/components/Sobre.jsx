@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import "./Sobre.css";
 
 function Sobre() {
@@ -18,17 +17,6 @@ function Sobre() {
                         escola, o trabalho, a saúde e o dia a dia da comunidade surda. Cada
                         pessoa que aprende ajuda a derrubar uma barreira de comunicação.
                     </p>
-                </div>
-
-                <div className="about-card">
-                    <h3 className="about-card-title">Acompanhe a sua jornada</h3>
-                    <p className="about-card-text">
-                        Crie uma conta para fazer parte do guia desde o início.
-                    </p>
-                    <div className="about-buttons">
-                        <Link to="/cadastrar" className="about-signup-button">Criar conta</Link>
-                        <Link to="/entrar" className="about-login-button">Entrar</Link>
-                    </div>
                 </div>
             </div>
         </section>

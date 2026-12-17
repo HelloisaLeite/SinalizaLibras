@@ -6,6 +6,7 @@ import Tips from "../components/Tips.jsx";
 import Sobre from "../components/Sobre.jsx";
 import Footer from "../components/Footer.jsx";
 
+
 function Home() {
     return (
         <>
@@ -17,7 +18,7 @@ function Home() {
             <Tips />
             <Sobre />
             <Footer />
-            
+
         </>
     );
 }

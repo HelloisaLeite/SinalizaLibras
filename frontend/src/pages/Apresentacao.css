@@ -1,0 +1,239 @@
+.intro-hero {
+    padding: 100px 24px 70px;
+}
+
+.intro-hero-container {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 56px 32px 12px 56px;
+    border-radius: 48px;
+    background:
+        radial-gradient(circle at 0% 15%, #fbe9b5 0%, transparent 40%),
+        radial-gradient(circle at 60% 100%, #fbe6c4 0%, transparent 35%),
+        #fdf3e1;
+}
+
+/* Texto */
+
+.intro-hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 70px;
+}
+
+.intro-hero-badge {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--primary-text-color);
+}
+
+.intro-hero-title {
+    margin: 22px 0 20px;
+    font-family: var(--title-font-family);
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--primary-title-color);
+}
+
+.intro-hero-highlight {
+    display: block;
+    color: var(--secondary-title-color);
+}
+
+.intro-hero-text {
+    max-width: 440px;
+    margin-bottom: 28px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+/* Botões */
+
+.intro-hero-buttons {
+    display: flex;
+    gap: 14px;
+}
+
+.intro-primary-button,
+.intro-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.intro-primary-button {
+    background-color: var(--primary-button-color);
+    color: #ffffff;
+}
+
+.intro-primary-button:hover {
+    opacity: 0.85;
+}
+
+.intro-secondary-button {
+    border-color: var(--primary-button-color);
+    color: var(--primary-button-color);
+}
+
+.intro-secondary-button:hover {
+    background-color: var(--hover-color);
+}
+
+/* Imagem da Eva */
+
+.intro-hero-image {
+    position: relative;
+    margin-top: 6px;
+    overflow: visible;
+}
+
+.intro-hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.intro-hero-bubble {
+    position: absolute;
+    top: -22px;
+    right: -8px;
+    width: 200px;
+    padding: 14px 16px;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.intro-hero-bubble strong {
+    color: var(--secondary-title-color);
+}
+
+/* O que você vai encontrar */
+
+.intro-features {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px 70px;
+}
+
+.intro-section-title {
+    margin-bottom: 28px;
+    font-family: var(--title-font-family);
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--primary-title-color);
+}
+
+.intro-features-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.intro-feature-card {
+    padding: 28px 24px;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.intro-feature-card h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.intro-feature-card p {
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+/* Chamada final */
+
+.intro-final-call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 24px 90px;
+    text-align: center;
+}
+
+.intro-final-call .intro-section-title {
+    margin-bottom: 8px;
+}
+
+.intro-final-call-text {
+    margin-bottom: 24px;
+    color: var(--secondary-text-color);
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .intro-hero-container {
+        padding: 40px 24px 12px 40px;
+        gap: 24px;
+    }
+
+    .intro-hero-title {
+        font-size: 44px;
+    }
+}
+
+/* Tablet e celular: uma coluna só */
+
+@media (max-width: 800px) {
+    .intro-hero-container {
+        grid-template-columns: 1fr;
+        padding: 32px 24px 12px;
+        border-radius: 32px;
+    }
+
+    .intro-hero-content {
+        padding-bottom: 24px;
+    }
+
+    .intro-hero-title {
+        font-size: 38px;
+    }
+
+    .intro-hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .intro-hero-image {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .intro-hero-bubble {
+        right: 8px;
+    }
+
+    .intro-features-list {
+        grid-template-columns: 1fr;
+    }
+}
