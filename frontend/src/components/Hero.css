@@ -1,0 +1,179 @@
+.hero {
+    padding: 100px 24px 70px;
+}
+
+.hero-container {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 56px 32px 12px 56px;
+    border-radius: 48px;
+    background:
+        radial-gradient(circle at 0% 15%, #fbe9b5 0%, transparent 40%),
+        radial-gradient(circle at 60% 100%, #fbe6c4 0%, transparent 35%),
+        #fdf3e1;
+}
+
+/* Texto */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 70px;
+}
+
+.hero-badge {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--primary-text-color);
+}
+
+.hero-title {
+    margin: 22px 0 20px;
+    font-family: var(--title-font-family);
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--primary-title-color);
+}
+
+.hero-highlight {
+    display: block;
+    color: var(--secondary-title-color);
+}
+
+.hero-text {
+    max-width: 440px;
+    margin-bottom: 28px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+/* Botões */
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.explore-button,
+.account-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.explore-button {
+    background-color: var(--primary-button-color);
+    color: #ffffff;
+}
+
+.explore-button:hover {
+    opacity: 0.85;
+}
+
+.account-button {
+    background-color: #ffffff;
+    border-color: #ece4d3;
+    color: var(--primary-text-color);
+}
+
+.account-button:hover {
+    background-color: var(--hover-color);
+}
+
+/* Imagem da Eva */
+
+.hero-image {
+    position: relative;
+    margin-top: 6px;
+    overflow: visible;
+    
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.hero-bubble {
+    position: absolute;
+    top: -22px;
+    right: -8px;
+    width: 200px;
+    padding: 14px 16px;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.hero-bubble strong {
+    color: var(--secondary-title-color);
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .hero-container {
+        padding: 40px 24px 12px 40px;
+        gap: 24px;
+    }
+
+    .hero-title {
+        font-size: 44px;
+    }
+}
+
+/* Tablet e celular: uma coluna só */
+
+@media (max-width: 800px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        padding: 32px 24px 12px;
+        border-radius: 32px;
+    }
+
+    .hero-content {
+        padding-bottom: 24px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .hero-bubble {
+        right: 8px;
+    }
+}

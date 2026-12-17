@@ -1,0 +1,133 @@
+.tips {
+    padding: 72px 24px 80px;
+    background: linear-gradient(180deg, #fff2b0 0%, #fff7cc 55%, var(--background-color) 100%);
+    scroll-margin-top: 70px;
+}
+
+.tips-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho da seção */
+
+.tips-header {
+    margin-bottom: 36px;
+}
+
+.tips-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--secondary-title-color);
+    font-size: 14px;
+}
+
+.tips-title {
+    margin: 6px 0 14px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-title-color);
+}
+
+.tips-subtitle {
+    font-size: 16px;
+    color: var(--secondary-text-color);
+}
+
+/* Grade de cards */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tip-card {
+    padding: 24px;
+    border: 1px solid #f3e3b0;
+    border-radius: 32px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 26px rgba(226, 131, 60, 0.12);
+}
+
+/* Círculo do ícone (cor muda conforme a dica) */
+
+.tip-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+}
+
+.tip-icon img {
+    width: 22px;
+    height: 22px;
+}
+
+.tip-icon-pratica { background-color: #ffd93d; }
+.tip-icon-conversa { background-color: #c9e8ff; }
+.tip-icon-expressao { background-color: #fde0c0; }
+.tip-icon-cultura { background-color: #c8f2dc; }
+.tip-icon-materiais { background-color: #ffd93d; }
+
+/* Texto do card */
+
+.tip-card-title {
+    margin-bottom: 8px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-title-color);
+}
+
+.tip-card-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .tips {
+        padding: 64px 32px 72px;
+    }
+
+    .tips-grid {
+        gap: 16px;
+    }
+
+    .tip-card {
+        padding: 20px;
+    }
+
+    .tip-card-text {
+        font-size: 15px;
+    }
+}
+
+/* Tablet: 2 colunas */
+
+@media (max-width: 800px) {
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celular: 1 coluna */
+
+@media (max-width: 560px) {
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-title {
+        font-size: 30px;
+    }
+}

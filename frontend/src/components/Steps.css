@@ -1,0 +1,193 @@
+.steps {
+    scroll-margin-top: 70px;
+    margin-bottom: 40px;
+}
+
+.steps-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho da seção */
+
+.steps-header {
+    margin-bottom: 40px;
+}
+
+.steps-label {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--secondary-title-color);
+}
+
+.steps-title {
+    margin: 6px 0 10px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-title-color);
+}
+
+.steps-subtitle {
+    font-size: 15px;
+    color: var(--secondary-text-color);
+}
+
+/* Lista com a linha tracejada no meio */
+
+.steps-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    list-style: none;
+}
+
+.steps-list::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    bottom: 0;
+    left: 50%;
+    border-left: 2px dashed #ffd93d;
+    transform: translateX(-50%);
+}
+
+/* Cada passo: card | bolinha | card */
+
+.step-item {
+    display: grid;
+    grid-template-columns: 1fr 56px 1fr;
+    align-items: start;
+}
+
+.step-number {
+    grid-column: 2;
+    grid-row: 1;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin: 0 auto;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-title-color);
+}
+
+/* Cores das bolinhas */
+
+.step-item:nth-child(1) .step-number { background-color: #ffd93d; }
+.step-item:nth-child(2) .step-number { background-color: #c8f2dc; }
+.step-item:nth-child(3) .step-number { background-color: #c9e8ff; }
+.step-item:nth-child(4) .step-number { background-color: #fde0c0; }
+.step-item:nth-child(5) .step-number { background-color: #ff8f1f; }
+
+/* Card */
+
+.step-card {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 22px 26px;
+    border: 1px solid #f3e3b0;
+    border-radius: 22px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(226, 131, 60, 0.1);
+}
+
+/* Passos pares (2 e 4): card do lado direito */
+
+.step-item:nth-child(even) .step-card {
+    grid-column: 3;
+}
+
+.step-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.step-icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.step-card-title {
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--primary-title-color);
+}
+
+.step-card-text {
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+.step-link {
+    display: inline-block;
+    border-bottom: 1px solid #8a3b05;
+    font-size: 13px;
+    font-weight: 600;
+    color: #8a3b05;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.tips {
+    scroll-margin-top: 70px;
+}
+
+.step-link:hover {
+    opacity: 0.7;
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .steps {
+        padding: 20px 32px;
+    }
+
+    .step-card {
+        padding: 18px 20px;
+    }
+}
+
+/* Tablet e celular: linha na esquerda e cards todos do mesmo lado */
+
+@media (max-width: 800px) {
+    .steps-list::before {
+        left: 22px;
+    }
+
+    .step-item {
+        grid-template-columns: 44px 1fr;
+        column-gap: 16px;
+    }
+
+    .step-number {
+        grid-column: 1;
+    }
+
+    .step-card,
+    .step-item:nth-child(even) .step-card {
+        grid-column: 2;
+    }
+
+    .steps-title {
+        font-size: 30px;
+    }
+}

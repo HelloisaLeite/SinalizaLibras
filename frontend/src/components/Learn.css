@@ -1,0 +1,191 @@
+.learn {
+    padding: 60px 24px 96px;
+    background: linear-gradient(180deg, #fff2b0 0%, #fff7cc 55%, var(--background-color) 100%);
+    scroll-margin-top: 70px;
+}
+
+.learn-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho da seção */
+
+.learn-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 36px;
+}
+
+.learn-header-text {
+    max-width: 560px;
+}
+
+.learn-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--secondary-title-color);
+    font-size: 14px;
+}
+
+.learn-title {
+    margin: 6px 0 12px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-title-color);
+}
+
+.learn-subtitle {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+.learn-all-button {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 22px;
+    border-radius: 999px;
+    background-color: var(--secondary-button-color);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-button-color);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.learn-all-button:hover {
+    background-color: #f27d0a;
+}
+
+/* Grade de cards */
+
+.learn-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.learn-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+    border: 1px solid #f3e3b0;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(226, 131, 60, 0.12);
+}
+
+.learn-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+
+/* Etiqueta do tipo */
+
+.learn-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border: 1px solid #f0dc8a;
+    border-radius: 999px;
+    background-color: #fdeeb0;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--primary-title-color);
+}
+
+/* Texto do card */
+
+.learn-card-title {
+    margin-bottom: 8px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-title-color);
+}
+
+.learn-card-text {
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+/* Botão "Ver detalhes" */
+
+.learn-details-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    margin-top: auto;
+    padding: 0 20px;
+    border: 1px solid var(--gray);
+    border-radius: 999px;
+    background-color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary-text-color);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.learn-details-button:hover {
+    background-color: var(--hover-color);
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .learn {
+        padding: 64px 32px 80px;
+    }
+
+    .learn-grid {
+        gap: 16px;
+    }
+
+    .learn-card {
+        padding: 18px;
+    }
+}
+
+/* Tablet: 2 colunas */
+
+@media (max-width: 800px) {
+    .learn-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celular: 1 coluna e cabeçalho empilhado */
+
+@media (max-width: 560px) {
+    .learn-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .learn-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learn-title {
+        font-size: 30px;
+    }
+}
