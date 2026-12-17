@@ -1,0 +1,141 @@
+.about {
+    padding: 72px 24px;
+    scroll-margin-top: 70px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 48px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #ffdd40 0%, #fff3b0 50%, #ffe3b8 100%);
+    box-shadow: 0 16px 40px rgba(226, 131, 60, 0.15);
+}
+
+/* Texto */
+
+.about-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--secondary-title-color);
+    font-size: 14px;
+}
+
+.about-title {
+    margin: 6px 0 16px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--primary-title-color);
+}
+
+.about-title-highlight {
+    color: var(--secondary-title-color);
+}
+
+.about-text {
+    margin-bottom: 12px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--primary-title-color);
+}
+
+/* Card branco */
+
+.about-card {
+    padding: 26px 24px;
+    border-radius: 28px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 26px rgba(226, 131, 60, 0.12);
+}
+
+.about-card-title {
+    margin-bottom: 8px;
+    font-family: 'Fredoka', var(--title-font-family);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-title-color);
+}
+
+.about-card-text {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--secondary-text-color);
+}
+
+.about-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.about-signup-button,
+.about-login-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 22px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-button-color);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.about-signup-button {
+    background-color: #ff8f1f;
+}
+
+.about-signup-button:hover {
+    background-color: #f27d0a;
+}
+
+.about-login-button {
+    background-color: #ffffff;
+    border-color: var(--gray);
+}
+
+.about-login-button:hover {
+    background-color: var(--hover-color);
+}
+
+/* Notebook (1024px) */
+
+@media (max-width: 1024px) {
+    .about {
+        padding: 64px 32px;
+    }
+
+    .about-container {
+        gap: 32px;
+        padding: 40px;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+}
+
+/* Tablet e celular: uma coluna só */
+
+@media (max-width: 800px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+        border-radius: 32px;
+    }
+
+    .about-title {
+        font-size: 30px;
+    }
+}

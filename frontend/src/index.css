@@ -14,10 +14,14 @@
 
   /* botoes */
   --primary-button-color: #2c1e13;
-  --primary-button-text-color: #eec55e;
+  --secondary-button-color: #ff8f1f;
+  --tertiary-button-text-color: #eec55e;
 
   /* links/navegacao */
   --hover-color: #faeec9;
+
+  /* cores */
+  --gray: #cccccc;
 
   @media (max-width: 1024px) {
     font-size: 16px;
@@ -35,4 +39,8 @@ body {
   font-family: var(--text-font-family);
   color: var(--primary-text-color);
   font-size: var(--primary-text-font-size);
+}
+
+h3 {
+  color: var(--secondary-title-color);
 }
