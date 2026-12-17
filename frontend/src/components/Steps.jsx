@@ -6,7 +6,7 @@ const steps = [
         title: "Conheça o que é Libras",
         text: "A Libras é uma língua completa, com gramática própria, reconhecida por lei no Brasil. Não é mímica nem português sinalizado.",
         linkText: "Ler materiais de apoio",
-        linkTo: "#materiais",
+        linkTo: "/recursos",
         icon: "/src/assets/icon-compass.png",
     },
     {
