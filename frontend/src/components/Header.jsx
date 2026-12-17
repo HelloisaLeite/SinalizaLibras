@@ -6,7 +6,9 @@ function Header() {
         <header>
             <div className="header-content">
                 <div className="logo">
-                    <img src="/src/assets/logo.png" alt="Ícone do Sinaliza Libras" />
+                    <Link to="/">
+                        <img src="/src/assets/logo.png" alt="Ícone do Sinaliza Libras" />
+                    </Link>
                 </div>
                 <div className="nav-container">
                     <nav>
