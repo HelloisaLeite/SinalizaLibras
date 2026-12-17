@@ -4,6 +4,7 @@ import Steps from "../components/Steps.jsx";
 import Learn from "../components/Learn.jsx";
 import Resources from "../components/Resources.jsx";
 import Tips from "../components/Tips.jsx";
+import Sobre from "../components/Sobre.jsx";
 
 function Home() {
     return (
@@ -15,6 +16,8 @@ function Home() {
             <Learn />
             <Resources />
             <Tips />
+            <Sobre />
+
         </>
     );
 }

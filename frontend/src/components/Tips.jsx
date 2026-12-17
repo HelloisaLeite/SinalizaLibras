@@ -6,7 +6,7 @@ const tips = [
         slug: "pratica",
         title: "Pratique um pouco todos os dias",
         text: "Dez minutos diários rendem mais do que uma longa sessão por semana. Revise sinais e treine em frente ao espelho.",
-        icon: "/src/assets/icon-repeat.svg",
+        icon: "/src/assets/icon-repeat.png",
     },
     {
         id: 2,
