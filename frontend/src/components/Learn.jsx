@@ -1,12 +1,7 @@
+
 import { Link } from "react-router-dom";
 import "./Learn.css";
-
-// Cada tipo tem o texto da etiqueta e o ícone (usado no quadrado e na etiqueta)
-const types = {
-    gratuito: { label: "Curso gratuito", icon: "/src/assets/icon-graduation.svg" },
-    pago: { label: "Curso pago", icon: "/src/assets/icon-wallet.svg" },
-    instituicao: { label: "Instituição de ensino", icon: "/src/assets/icon-institution.svg" },
-};
+import CardLearn from "./CardLearn.jsx";
 
 const options = [
     {
@@ -67,33 +62,16 @@ function Learn() {
                             sua rotina.
                         </p>
                     </div>
+
                     <Link to="/recursos" className="learn-all-button">
                         Ver todos os recursos →
                     </Link>
                 </div>
 
                 <div className="learn-grid">
-                    {options.map((option) => {
-                        const type = types[option.type];
-
-                        return (
-                            <article className="learn-card" key={option.id}>
-                                <div className="learn-card-top">
-                                    <span className="learn-tag">
-                                        <img src={type.icon} alt="" />
-                                        {type.label}
-                                    </span>
-                                </div>
-
-                                <h3 className="learn-card-title">{option.title}</h3>
-                                <p className="learn-card-text">{option.text}</p>
-
-                                <Link to={option.linkTo} className="learn-details-button">
-                                    Ver detalhes →
-                                </Link>
-                            </article>
-                        );
-                    })}
+                    {options.map((option) => (
+                        <CardLearn key={option.id} {...option} />
+                    ))}
                 </div>
             </div>
         </section>

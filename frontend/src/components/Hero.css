@@ -66,8 +66,7 @@
     margin-bottom: 32px;
 }
 
-.explore-button,
-.account-button {
+.explore-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -88,16 +87,6 @@
 
 .explore-button:hover {
     opacity: 0.85;
-}
-
-.account-button {
-    background-color: #ffffff;
-    border-color: #ece4d3;
-    color: var(--primary-text-color);
-}
-
-.account-button:hover {
-    background-color: var(--hover-color);
 }
 
 /* Imagem da Eva */

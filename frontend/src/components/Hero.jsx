@@ -20,7 +20,6 @@ function Hero() {
 
                     <div className="hero-buttons">
                         <Link to="/recursos" className="explore-button">Explorar materiais →</Link>
-                        <Link to="/cadastrar" className="account-button">Criar minha conta</Link>
                     </div>
                 </div>
 
