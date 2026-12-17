@@ -25,17 +25,6 @@ function Header({ mostrarNavegacao = true, mostrarBotoes = true }) {
                         </nav>
                     </div>
                 )}
-
-                {mostrarBotoes && (
-                    <div className="auth-buttons">
-                        <Link to="/entrar" className="login-button">
-                            Entrar
-                        </Link>
-                        <Link to="/cadastrar" className="signup-button">
-                            Cadastrar
-                        </Link>
-                    </div>
-                )}
             </div>
 
             <div className="line"></div>

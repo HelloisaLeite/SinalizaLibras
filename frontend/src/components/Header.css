@@ -64,46 +64,6 @@ nav a:hover {
     color: #8a3b05;
 }
 
-/* Botões */
-
-.auth-buttons {
-    display: flex;
-    gap: 8px;
-}
-
-.login-button,
-.signup-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    height: 38px;
-    padding: 0 22px;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    font-size: 13px;
-    font-weight: 800;
-    color: #3d1f08;
-    text-decoration: none;
-    transition: background-color 0.2s ease;
-}
-
-.login-button {
-    background-color: #ffffff;
-    border-color: #efe9c4;
-}
-
-.login-button:hover {
-    background-color: #fff8d6;
-}
-
-.signup-button {
-    background-color: #ff8f1f;
-}
-
-.signup-button:hover {
-    background-color: #f27d0a;
-}
-
 /* Telas pequenas: esconde só o menu de links */
 
 @media (max-width: 900px) {
