@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import "./CardLearn.css";
 
-// Texto da etiqueta de cada tipo
 const labels = {
     gratuito: "Curso gratuito",
     pago: "Curso pago",

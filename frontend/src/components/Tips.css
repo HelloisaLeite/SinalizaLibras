@@ -9,8 +9,6 @@
     margin: 0 auto;
 }
 
-/* Cabeçalho da seção */
-
 .tips-header {
     margin-bottom: 36px;
 }
@@ -37,7 +35,6 @@
     color: var(--secondary-text-color);
 }
 
-/* Grade de cards */
 
 .tips-grid {
     display: grid;
@@ -53,7 +50,6 @@
     box-shadow: 0 10px 26px rgba(226, 131, 60, 0.12);
 }
 
-/* Círculo do ícone (cor muda conforme a dica) */
 
 .tip-icon {
     display: flex;
@@ -76,7 +72,6 @@
 .tip-icon-cultura { background-color: #c8f2dc; }
 .tip-icon-materiais { background-color: #ffd93d; }
 
-/* Texto do card */
 
 .tip-card-title {
     margin-bottom: 8px;
