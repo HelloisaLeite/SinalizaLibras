@@ -7,7 +7,7 @@ function Cadastro() {
   function handleSubmit(event) {
     event.preventDefault();
     alert("Conta criada com sucesso!");
-    navigate("/");
+    navigate("/inicio");
   }
 
   return (

@@ -6,7 +6,7 @@ function Header({ mostrarNavegacao = true, mostrarBotoes = true }) {
         <header>
             <div className="header-content">
                 <div className="logo">
-                    <Link to="/">
+                    <Link to="/inicio">
                         <img
                             src="/src/assets/logo.png"
                             alt="Ícone do Sinaliza Libras"
