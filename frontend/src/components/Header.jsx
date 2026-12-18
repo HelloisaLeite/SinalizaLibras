@@ -6,7 +6,7 @@ function Header({ mostrarNavegacao = true, mostrarBotoes = true }) {
         <header>
             <div className="header-content">
                 <div className="logo">
-                    <Link to="/">
+                    <Link to="/inicio">
                         <img
                             src="/src/assets/logo.png"
                             alt="Ícone do Sinaliza Libras"
@@ -23,17 +23,6 @@ function Header({ mostrarNavegacao = true, mostrarBotoes = true }) {
                             <a href="#sobre">Sobre</a>
                             <Link to="/recursos">Recursos</Link>
                         </nav>
-                    </div>
-                )}
-
-                {mostrarBotoes && (
-                    <div className="auth-buttons">
-                        <Link to="/entrar" className="login-button">
-                            Entrar
-                        </Link>
-                        <Link to="/cadastrar" className="signup-button">
-                            Cadastrar
-                        </Link>
                     </div>
                 )}
             </div>

@@ -1,29 +1,25 @@
 
 import { Routes, Route } from "react-router-dom";
 
+import Apresentacao from "./pages/Apresentacao.jsx";
 import Home from "./pages/Home.jsx";
 import Recursos from "./pages/Recursos.jsx";
-import Entrar from "./pages/Entrar.jsx";
 import Cadastro from "./pages/Cadastro.jsx";
-import Apresentacao from "./pages/Apresentacao.jsx";
+import Entrar from "./pages/Entrar.jsx";
 
 import ProtectedRoute from "./components/ProtectedRoute.jsx";
 
 function App() {
   return (
     <Routes>
-      {/* Páginas públicas */}
-      <Route path="/" element={<Home />} />
-      <Route path="/recursos" element={<Recursos />} />
+      <Route path="/" element={<Apresentacao />} />
+
       <Route path="/entrar" element={<Entrar />} />
       <Route path="/cadastrar" element={<Cadastro />} />
+      <Route path="/recursos" element={<Recursos />} />
 
-      {/* Página protegida */}
       <Route element={<ProtectedRoute />}>
-        <Route
-          path="/apresentacao"
-          element={<Apresentacao />}
-        />
+        <Route path="/inicio" element={<Home />} />
       </Route>
     </Routes>
   );

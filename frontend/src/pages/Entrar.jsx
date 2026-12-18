@@ -1,6 +1,5 @@
 
 import { Link, useNavigate } from "react-router-dom";
-import { useState } from "react";
 import { useAuth } from "../contexts/AuthContext";
 import "./Entrar.css";
 
@@ -8,27 +7,21 @@ function Entrar() {
     const navigate = useNavigate();
     const { login } = useAuth();
 
-    const [email, setEmail] = useState("");
-    const [senha, setSenha] = useState("");
-    const [erro, setErro] = useState("");
-    const [carregando, setCarregando] = useState(false);
-
     async function handleSubmit(event) {
         event.preventDefault();
 
-        setErro("");
-        setCarregando(true);
+        const dados = new FormData(event.currentTarget);
+        const email = dados.get("email");
+        const senha = dados.get("senha");
 
         try {
             await login(email, senha);
-            navigate("/");
+            navigate("/inicio");
         } catch (error) {
-            setErro(
+            alert(
                 error.response?.data?.detail ||
-                "Não foi possível realizar o login. Tente novamente."
+                "Não foi possível entrar. Verifique seu e-mail e sua senha."
             );
-        } finally {
-            setCarregando(false);
         }
     }
 
@@ -69,8 +62,6 @@ function Entrar() {
                             name="email"
                             type="email"
                             placeholder="voce@email.com"
-                            value={email}
-                            onChange={(event) => setEmail(event.target.value)}
                             required
                         />
                     </div>
@@ -82,20 +73,12 @@ function Entrar() {
                             name="senha"
                             type="password"
                             placeholder="••••••••"
-                            value={senha}
-                            onChange={(event) => setSenha(event.target.value)}
                             required
                         />
                     </div>
 
-                    {erro && <p className="signin-error">{erro}</p>}
-
-                    <button
-                        type="submit"
-                        className="signin-submit-button"
-                        disabled={carregando}
-                    >
-                        {carregando ? "Entrando..." : "Entrar"}
+                    <button type="submit" className="signin-submit-button">
+                        Entrar
                     </button>
 
                     <p className="signin-register-text">
